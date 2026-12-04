@@ -5,7 +5,7 @@ CREATE DATABASE IF NOT EXISTS climb_risk
 USE climb_risk;
 
 CREATE TABLE companies (
-    company_id INT UNSIGNED NOT NULL ,
+    company_id INT UNSIGNED NOT NULL AUTO_INCREMENT,
     company_name VARCHAR(120) NOT NULL,
     industry VARCHAR(80) NOT NULL,
     headquarters_city VARCHAR(100) NOT NULL,
