@@ -5,6 +5,7 @@ SQLAlchemy 2.0 models, Alembic migrations, and queries for the five ClimbRisk ta
 ## Setup
 
 Run these commands from `week6-orm/` with Python 3.10+ and a running MySQL 8 server. Change the MySQL username, password, and port if needed.
+If `python3 --version` shows Python 3.9 and you have `uv`, replace the first command below with `uv venv --python 3.12 --seed .venv`.
 
 ```bash
 python3 -m venv .venv
